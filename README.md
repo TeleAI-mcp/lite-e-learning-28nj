@@ -1,2 +1,3 @@
-# lite-e-learning-28nj
-Automated issue comment bot repository
+# Lite E Learning 28Nj
+
+Automated issue comment bot repository.
